@@ -1,0 +1,28 @@
+header, .navbar {
+  background-color: var(--color-primary) !important;
+  color: var(--color-text-on-primary) !important;
+}
+
+button, .btn {
+  background-color: var(--color-primary);
+  color: var(--color-text-on-primary);
+  border: none;
+  transition: background-color 0.2s;
+}
+
+button:hover, .btn:hover {
+  background-color: var(--color-primary-light);
+}
+
+a, .active, .sidebar a.active {
+  color: var(--color-primary);
+}
+
+h1, h2, h3 {
+  color: var(--color-primary);
+}
+
+.alert, .alert-info {
+  background-color: var(--color-primary-light);
+  color: var(--color-primary);
+}
